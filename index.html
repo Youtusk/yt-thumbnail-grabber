@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Télécharger Miniature YouTube 4K - Extracteur Pro</title>
+    <meta name="description" content="Outil gratuit pour extraire et télécharger la miniature de n'importe quelle vidéo YouTube en qualité maximale (4K HD). Rapide, 100% gratuit et sans inscription.">
+    <meta name="keywords" content="telecharger miniature youtube, extraire miniature youtube, youtube thumbnail grabber, recuperer image youtube hd, miniature youtube 4k">
+    <meta property="og:title" content="Extracteur de Miniatures YouTube 4K">
+    <meta property="og:description" content="Obtenez n'importe quelle miniature YouTube en Qualité Max (4K) en un clic.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/lucide@latest/css/lucide.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="empire-nav">
+        <span>Découvrir aussi :</span>
+        <a href="../linkedin-formatter/index.html" class="empire-link">Formatteur Pro LinkedIn</a>
+    </nav>
+
+    <div class="background-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Extracteur Pro <span>YouTube</span></h1>
+            <p>Obtenez n'importe quelle miniature en qualité 4K instantanément.</p>
+        </header>
+
+        <div class="editor-panel">
+            <div class="input-group">
+                <i data-lucide="link" class="input-icon"></i>
+                <input type="text" id="yt-url" placeholder="Collez un lien YouTube ici (ex: https://youtu.be/...)">
+                <button id="btn-extract" class="tool-btn extract-btn" title="Extraire">
+                    <i data-lucide="search"></i>
+                </button>
+            </div>
+
+            <div id="error-message" class="error-msg hidden">Lien invalide. Vérifiez qu'il s'agit bien d'une vidéo YouTube.</div>
+
+            <div id="result-area" class="result-area hidden">
+                <div class="image-wrapper">
+                    <img id="thumbnail-preview" src="" alt="Miniature YouTube">
+                    <div class="quality-badge" id="quality-badge">4K MAX</div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button id="btn-download-hq" class="action-btn success">
+                        <i data-lucide="download"></i>
+                        <span>Télécharger (Qualité Max)</span>
+                    </button>
+                    <button id="btn-download-sd" class="action-btn secondary">
+                        <i data-lucide="image"></i>
+                        <span>Qualité Standard</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
